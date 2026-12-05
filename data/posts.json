@@ -1,0 +1,279 @@
+[
+  {
+    "n": 1,
+    "cat": "books",
+    "title": "දිනපතා 1%ක් වැඩිදියුණු වන්න",
+    "hook": "සුළු වෙනස්කම්, කාලයත් සමඟ විශාල ප්‍රතිඵල බවට පත්වේ.",
+    "story": [
+      "ජේම්ස් ක්ලියර්ගේ Atomic Habits පොතේ ප්‍රධාන අදහස මෙයයි. සෑම දිනකම අපි 1%ක් වැඩිදියුණු වුවහොත්, වසරක් අවසානයේ අපි මුල් තත්ත්වයට වඩා ආසන්න වශයෙන් 37 ගුණයක් දියුණු වී සිටිමු.",
+      "අපි බොහෝ විට බලාපොරොත්තු වන්නේ එක පිම්මෙන් ලැබෙන විශාල වෙනසකි. නමුත් සැබෑ වෙනස ඇති වන්නේ කිසිවෙකු නොදකින සුළු පියවරවල් නිසාය."
+    ],
+    "todo": "දැනටමත් ඔබ කරන දෙයකට අද විනාඩි 5ක් අමතරව එක් කරන්න. පොතක පිටුවක් කියවීම, සවස ඇවිදීමක් හෝ අලුත් වචනයක් ඉගෙන ගැනීම.",
+    "src": "Atomic Habits - ජේම්ස් ක්ලියර්",
+    "img": "images/art-4.jpg",
+    "date": "2026-11-30",
+    "en": {
+      "title": "Improve by 1% Every Day",
+      "hook": "Small changes turn into big results over time.",
+      "story": [
+        "This is a central idea in James Clear’s Atomic Habits. If we improve by 1% every day, by the end of a year we will be roughly 37 times better than where we started.",
+        "We often hope for a dramatic change in one leap. Yet real change comes from small steps that nobody notices."
+      ],
+      "todo": "Add five minutes to something you already do today: read a page, take an evening walk or learn a new word.",
+      "src": "Atomic Habits — James Clear"
+    }
+  },
+  {
+    "n": 2,
+    "cat": "history",
+    "title": "තත්පර 12ක ගුවන් ගමනක්",
+    "hook": "ලෝකය වෙනස් කළ බොහෝ දේ ආරම්භ වන්නේ කුඩා, අසම්පූර්ණ ලෙසිනි.",
+    "story": [
+      "1903 දෙසැම්බර් 17 වනදා, රයිට් සහෝදරයෝ ඇමරිකාවේ කිටි හෝක් හිදී බලයෙන් ධාවනය වන ගුවන් යානයක් මිනිසෙකු සහිතව පළමු වරට ගුවන් ගත කළහ.",
+      "ඒ පළමු ගමන තත්පර 12ක් පමණක් පැවතුණු අතර, මීටර් 37ක් පමණ දුරක් ගමන් කළේය. එදිනම අවසන් ගමන තත්පර 59ක් පමණ ගියේය. අද අපි ගුවන් ගමන් කරන්නේ එම කුඩා ආරම්භයේ දිගුවක් ලෙසිනි."
+    ],
+    "todo": "ඔබේ විශාල සිහිනයේ පළමු තත්පර 12 අද ආරම්භ කරන්න. එක ඊමේල් එකක්, එක ඇමතුමක් හෝ එක සටහනක්.",
+    "src": "ඉතිහාසයෙන් - රයිට් සහෝදරයෝ",
+    "img": "images/art-1.jpg",
+    "date": "2026-12-01",
+    "en": {
+      "title": "A Twelve-Second Flight",
+      "hook": "Many things that changed the world began small and imperfect.",
+      "story": [
+        "On December 17, 1903, the Wright brothers flew a powered aircraft carrying a person at Kitty Hawk, America.",
+        "The first flight lasted just 12 seconds and covered about 37 metres. The final flight that day lasted about 59 seconds. Modern air travel grew from that small beginning."
+      ],
+      "todo": "Begin the first twelve seconds of your big dream today: one email, one call or one note.",
+      "src": "History — The Wright brothers"
+    }
+  },
+  {
+    "n": 3,
+    "cat": "social",
+    "title": "නමක් මතක තබා ගැනීමේ බලය",
+    "hook": "කෙනෙකුට තමන්ගේ නම ඇසීම තරම් ප්‍රිය කරන වචනයක් නැත.",
+    "story": [
+      "ඩේල් කානගී How to Win Friends and Influence People පොතේ පවසන්නේ, ඕනෑම භාෂාවකින් මිනිසෙකුට වඩාත්ම මිහිරි ශබ්දය ඔහුගේම නම බවයි.",
+      "අලුත් කෙනෙකු හමුවූ විට නම හොඳින් අසා, සංවාදයේදී එක් වරක් දෙවරක් එය භාවිතා කරන්න. එවිට ඔහු හෝ ඇය ඔබට වැදගත් කෙනෙකු බව දැනේ."
+    ],
+    "todo": "අද හමුවන පළමු අලුත් පුද්ගලයාගේ නම මතක තබා ගෙන, සවස වන තුරු එය නැවත කියා බලන්න.",
+    "src": "How to Win Friends and Influence People - ඩේල් කානගී",
+    "img": "images/art-2.jpg",
+    "date": "2026-12-02",
+    "en": {
+      "title": "The Power of Remembering a Name",
+      "hook": "Few words are as welcome to someone as their own name.",
+      "story": [
+        "In How to Win Friends and Influence People, Dale Carnegie describes a person’s own name as an especially sweet sound in any language.",
+        "When you meet someone new, listen carefully to their name and use it once or twice in conversation. It helps them feel that they matter to you."
+      ],
+      "todo": "Remember the name of the first new person you meet today and recall it this evening.",
+      "src": "How to Win Friends and Influence People — Dale Carnegie"
+    }
+  },
+  {
+    "n": 4,
+    "cat": "street",
+    "title": "මග හැරුණු බස් එක",
+    "hook": "ගිය දේ ගැන නොව, එන දේ ගැන ශක්තිය යොදවන්න.",
+    "story": [
+      "උදේ බස් එක ඇස් ඉදිරිපිටම පිටත් වී ගියහොත්, බොහෝ දෙනා කෝපයෙන් හෝ කලකිරීමෙන් වේලාව නාස්ති කරති.",
+      "පාරේ පළපුරුදු ගමන්කරුවන් කරන්නේ කෙටි සුසුමක් හෙළා, ඊළඟ බස් එක කොතැනින් ගත හැකිදැයි බැලීමයි. අවස්ථාවක් මග හැරුණ විට, ශක්තිය යොමු විය යුත්තේ ඊළඟ අවස්ථාවටය."
+    ],
+    "todo": "අද මග හැරුණු දෙයක් ගැන සිතමින් සිටිනවා නම්, ඊළඟ පියවර එක පමණක් ලියා ඒක ක්‍රියාත්මක කරන්න.",
+    "src": "වීදි ජීවිතයෙන් ගත් පාඩමක්",
+    "img": "images/art-2.jpg",
+    "date": "2026-12-03",
+    "en": {
+      "title": "The Bus You Missed",
+      "hook": "Spend your energy on what comes next, not what has gone.",
+      "story": [
+        "When the morning bus leaves right before our eyes, many of us waste time feeling angry or disappointed.",
+        "Experienced commuters take a short breath and look for the next bus. When an opportunity passes, direct your energy towards the next one."
+      ],
+      "todo": "If you are dwelling on something you missed today, write down just one next step and take it.",
+      "src": "A lesson from street life"
+    }
+  },
+  {
+    "n": 5,
+    "cat": "books",
+    "title": "ජීවිතයට හේතුවක් ඇත්නම්",
+    "hook": "අරමුණක් ඇති මිනිසාට දුෂ්කරතා දරාගැනීම පහසු වේ.",
+    "story": [
+      "වික්ටර් ෆ්‍රැන්කල් මනෝවිද්‍යාඥයෙකි. ඔහු නාසි බන්ධනාගාර කඳවුරුවල වසර ගණනක් ගත කළ අතර, එම අත්දැකීම් ඇසුරින් Man's Search for Meaning ලිවීය.",
+      "සියල්ල අහිමි වුවද, තමා එම තත්ත්වයට ප්‍රතිචාර දක්වන ආකාරය තෝරා ගැනීමේ නිදහස මිනිසාට ඉතිරි වන බව ඔහු පැවසීය. අරමුණක් ඇත්තන්ට දුෂ්කරතා දරා ගැනීම පහසු බවද ඔහු නිරීක්ෂණය කළේය."
+    ],
+    "todo": "අද ඔබ දුෂ්කර දෙයක් කරන්නේ කුමක් වෙනුවෙන්දැයි වාක්‍යයකින් ලියා තබන්න.",
+    "src": "Man's Search for Meaning - වික්ටර් ෆ්‍රැන්කල්",
+    "img": "images/art-3.jpg",
+    "date": "2026-12-04",
+    "en": {
+      "title": "A Reason to Live",
+      "hook": "Having a purpose makes hardship easier to endure.",
+      "story": [
+        "Viktor Frankl was a psychologist who spent years in Nazi prison camps and wrote Man’s Search for Meaning from those experiences.",
+        "He argued that even when everything is lost, people retain the freedom to choose how they respond. He also observed that a sense of purpose helps people endure hardship."
+      ],
+      "todo": "Write one sentence explaining why you are doing something difficult today.",
+      "src": "Man’s Search for Meaning — Viktor Frankl"
+    }
+  },
+  {
+    "n": 6,
+    "cat": "history",
+    "title": "වැසි දිය බිඳක්වත් මුහුදට නොයැවිය යුතුය",
+    "hook": "සම්පත් අපතේ නොයවා ඉදිරි දැක්මකින් කළමනාකරණය කරන්න.",
+    "story": [
+      "12 වන සියවසේ රජ කළ මහා පරාක්‍රමබාහු රජුට කියැවෙන වදනකි මෙය. වැස්සෙන් වැටෙන දිය බිඳක්වත් ප්‍රයෝජනයට නොගෙන මුහුදට ගලා යාමට ඉඩ නොදිය යුතුය.",
+      "වැව්, අමුණු සහ ඇළ මාර්ග ගොඩනැගීම පිටුපස තිබුණේ මේ දැක්මයි. පරාක්‍රම සමුද්‍රය අදත් අපට පෙන්වන්නේ දූරදර්ශී කළමනාකරණයේ වටිනාකමයි."
+    ],
+    "todo": "අද ඔබ අපතේ යවන වේලාව, මුදල් හෝ ශක්තිය එකක් හඳුනාගෙන, එය කුඩා ප්‍රමාණයකින් හෝ නවත්වන්න.",
+    "src": "ශ්‍රී ලංකා ඉතිහාසයෙන් - මහා පරාක්‍රමබාහු",
+    "img": "images/art-1.jpg",
+    "date": "2026-12-05",
+    "en": {
+      "title": "Let No Drop of Rain Go to Waste",
+      "hook": "Manage resources with foresight rather than wasting them.",
+      "story": [
+        "This saying is attributed to King Parakramabahu the Great, who ruled in the twelfth century: not a drop of rainwater should reach the sea without being put to use.",
+        "That vision lay behind the construction of reservoirs, dams and canals. The Parakrama Samudra still illustrates the value of farsighted management."
+      ],
+      "todo": "Identify one way you waste time, money or energy and reduce it, even by a little.",
+      "src": "Sri Lankan history — Parakramabahu the Great"
+    }
+  },
+  {
+    "n": 7,
+    "cat": "books",
+    "title": "උදේම අභියෝගයට සූදානම් වන්න",
+    "hook": "අභියෝග අපේක්ෂිත වූ විට, කෝපය අඩු වේ.",
+    "story": [
+      "රෝම අධිරාජ්‍යයා වූ මාකස් ඔරීලියස් තමාට ම ලියූ සටහන් (Meditations) වල, උදේ අවදි වී ඔහුට බාධා කරන, කෘතඥතාව නැති, අධිමානී මිනිසුන් හමුවනු ඇතැයි තමාටම මතක් කර ගත්තේය.",
+      "ඒ දුක් වීමට නොව, සූදානම්ව සිටීමටය. දවසේ අපහසුතා අප්‍රත්‍යාශිත නොවන විට, අපේ ප්‍රතිචාරය ශාන්ත වේ."
+    ],
+    "todo": "අද උදෑසන, දවසේ ඇතිවිය හැකි එක අභියෝගයක් ගැන සිතා, එයට ඔබේ ප්‍රතිචාරය කල්තබා තීරණය කරන්න.",
+    "src": "Meditations - මාකස් ඔරීලියස්",
+    "img": "images/art-4.jpg",
+    "date": "2026-12-06",
+    "en": {
+      "title": "Prepare for Challenges in the Morning",
+      "hook": "When challenges are expected, anger diminishes.",
+      "story": [
+        "In his private notes, Meditations, Roman emperor Marcus Aurelius reminded himself each morning that he would meet obstructive, ungrateful and arrogant people.",
+        "This was not to make himself miserable but to prepare. When difficulties are not unexpected, we can respond more calmly."
+      ],
+      "todo": "Think of one challenge you may face today and decide in advance how you will respond.",
+      "src": "Meditations — Marcus Aurelius"
+    }
+  },
+  {
+    "n": 8,
+    "cat": "social",
+    "title": "මුලින් තේරුම් ගන්න, පසුව තේරුම් කරන්න",
+    "hook": "පිළිතුරු දීමට නොව, තේරුම් ගැනීමට අසන්න.",
+    "story": [
+      "ස්ටීවන් කවී The 7 Habits of Highly Effective People පොතේ එන පුරුද්දකි මෙය. බොහෝ විට අපි අන් අය කියන දේ අසන්නේ පිළිතුරු දීමට සූදානම් වෙමිනි, තේරුම් ගැනීමට නොවේ.",
+      "කෙනෙකු කතා කරන විට අතරමග නොකඩා, ඔහුගේ අදහස ඔබේම වචනවලින් නැවත පවසා බලන්න. එවිට වැරදි වැටහීම් අඩු වී විශ්වාසය වැඩි වේ."
+    ],
+    "todo": "අද එක් සංවාදයකදී, පිළිතුරු දීමට පෙර, අනෙකා කී දේ ඔබේ වචනවලින් එක් වරක් සාරාංශ කර පෙන්වන්න.",
+    "src": "The 7 Habits of Highly Effective People - ස්ටීවන් කවී",
+    "img": "images/art-2.jpg",
+    "date": "2026-12-07",
+    "en": {
+      "title": "Seek First to Understand",
+      "hook": "Listen to understand, not merely to reply.",
+      "story": [
+        "This habit appears in Stephen Covey’s The 7 Habits of Highly Effective People. Often we listen while preparing our reply rather than trying to understand.",
+        "Without interrupting, try restating the other person’s idea in your own words. This reduces misunderstandings and builds trust."
+      ],
+      "todo": "In one conversation today, summarize what the other person said before replying.",
+      "src": "The 7 Habits of Highly Effective People — Stephen Covey"
+    }
+  },
+  {
+    "n": 9,
+    "cat": "books",
+    "title": "අවධානය අලුත් ධනයයි",
+    "hook": "නොබෙදුණු අවධානය අද ලෝකයේ දුර්ලභ කුසලතාවකි.",
+    "story": [
+      "කැල් නිව්පෝට් Deep Work පොතේ පවසන්නේ, ගැටළු සහිත වැඩක් නොබෙදුණු අවධානයෙන් කිරීමේ හැකියාව අද වඩාත් දුර්ලභ සහ වටිනා කුසලතාවක් බවයි.",
+      "දුරකථන දැනුම්දීම් නිතර බලන විට අපේ මනස එක කාර්යයකින් තවත් කාර්යයකට පනින අතර, ගැඹුරු සිතීමට අවශ්‍ය කාලය අහිමි වේ."
+    ],
+    "todo": "අද පැයක් දුරකථනය වෙනත් කාමරයක තබා, එක වැඩක් පමණක් කරන්න.",
+    "src": "Deep Work - කැල් නිව්පෝට්",
+    "img": "images/art-3.jpg",
+    "date": "2026-12-08",
+    "en": {
+      "title": "Attention Is the New Wealth",
+      "hook": "Undivided attention is a rare skill today.",
+      "story": [
+        "In Deep Work, Cal Newport describes the ability to tackle demanding work with undivided attention as an increasingly rare and valuable skill.",
+        "When we constantly check phone notifications, our minds jump between tasks and lose the time needed for deep thinking."
+      ],
+      "todo": "Put your phone in another room for an hour today and focus on one task.",
+      "src": "Deep Work — Cal Newport"
+    }
+  },
+  {
+    "n": 10,
+    "cat": "street",
+    "title": "පෝලිම දිගු කඩයට යන්නේ ඇයි?",
+    "hook": "ජනප්‍රිය බව සහ හොඳ තත්ත්වය එකම දෙයක් නොවේ.",
+    "story": [
+      "දවල් ආහාරයට තැනක් සොයන විට, පෝලිමක් ඇති කඩය අපි නොදැනීම තෝරා ගනිමු. රොබර්ට් චල්ඩිනි Influence පොතේ මෙයට සමාජ සාක්ෂිය (social proof) යැයි කියයි.",
+      "අන් අය කරන දේ නිවැරදි යැයි අපි සිතමු. මෙය ප්‍රයෝජනවත් කෙටි මඟක් වුවත්, සෑම විටම නිවැරදි නොවේ."
+    ],
+    "todo": "අද තීරණයක් ගැනීමේදී, අන් අය කරන නිසාද, මට සැබවින්ම ඕනෑ නිසාද කියා තමන්ගෙන් අසන්න.",
+    "src": "Influence - රොබර්ට් චල්ඩිනි",
+    "img": "images/art-3.jpg",
+    "date": "2026-12-09",
+    "en": {
+      "title": "Why Choose the Shop with the Long Queue?",
+      "hook": "Popularity and quality are not the same thing.",
+      "story": [
+        "When looking for lunch, we instinctively choose the shop with a queue. Robert Cialdini calls this social proof in his book Influence.",
+        "We assume that what others do is right. This can be a useful shortcut, but it is not always correct."
+      ],
+      "todo": "When making a decision today, ask whether you truly want it or are simply following others.",
+      "src": "Influence — Robert Cialdini"
+    }
+  },
+  {
+    "n": 11,
+    "cat": "books",
+    "title": "පෙනෙන ධනයට වඩා නොපෙනෙන ධනය",
+    "hook": "ඉතිරි කළ දේ ඔබට අනාගතයේ නිදහස ලබා දෙයි.",
+    "story": [
+      "මෝගන් හවුසල් The Psychology of Money පොතේ පවසන්නේ, ලොකු ගෙයක් හෝ අලුත් වාහනයක් දැකීමෙන් කෙනෙකු ධනවතෙකැයි නිගමනය කිරීම වැරදි විය හැකි බවයි.",
+      "සැබෑ ධනය යනු වියදම් නොකර ඉතිරි කළ දෙයයි, එය කිසිවෙකුට නොපෙනේ. අන් අයට පෙන්වීමට වියදම් කරනවාට වඩා, ඔබට නිදහස දෙන ඉතිරියට සැලකිලිමත් වන්න."
+    ],
+    "todo": "ඔබට ඉතිරි කළ හැකි කුඩා මුදලක් තීරණය කර, මේ මාසයේදී එය මුලින්ම වෙන් කරන්න.",
+    "src": "The Psychology of Money - මෝගන් හවුසල්",
+    "img": "images/art-4.jpg",
+    "date": "2026-12-10",
+    "en": {
+      "title": "The Wealth You Cannot See",
+      "hook": "What you save gives you freedom in the future.",
+      "story": [
+        "In The Psychology of Money, Morgan Housel explains that seeing a large house or a new car can lead us to wrongly conclude that someone is wealthy.",
+        "Real wealth is what remains unspent, and it is invisible to others. Rather than spending to impress, pay attention to savings that give you freedom."
+      ],
+      "todo": "Choose a small amount you can save and set it aside first this month.",
+      "src": "The Psychology of Money — Morgan Housel"
+    }
+  },
+  {
+    "n": 12,
+    "cat": "street",
+    "date": "2026-12-05",
+    "title": "sdfsdsdf",
+    "hook": "dfsd",
+    "story": [
+      "sdfs"
+    ],
+    "todo": "sdfsdf",
+    "src": "sdf",
+    "img": "images/story-12-72f8b12b07.webp"
+  }
+]
