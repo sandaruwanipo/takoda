@@ -22,29 +22,5 @@
       "todo": "Add five minutes to something you already do today: read a page, take an evening walk or learn a new word.",
       "src": "Atomic Habits — James Clear"
     }
-  },
-  {
-    "n": 2,
-    "cat": "history",
-    "title": "තත්පර 12ක ගුවන් ගමනක්",
-    "hook": "ලෝකය වෙනස් කළ බොහෝ දේ ආරම්භ වන්නේ කුඩා, අසම්පූර්ණ ලෙසිනි.",
-    "story": [
-      "1903 දෙසැම්බර් 17 වනදා, රයිට් සහෝදරයෝ ඇමරිකාවේ කිටි හෝක් හිදී බලයෙන් ධාවනය වන ගුවන් යානයක් මිනිසෙකු සහිතව පළමු වරට ගුවන් ගත කළහ.",
-      "ඒ පළමු ගමන තත්පර 12ක් පමණක් පැවතුණු අතර, මීටර් 37ක් පමණ දුරක් ගමන් කළේය. එදිනම අවසන් ගමන තත්පර 59ක් පමණ ගියේය. අද අපි ගුවන් ගමන් කරන්නේ එම කුඩා ආරම්භයේ දිගුවක් ලෙසිනි."
-    ],
-    "todo": "ඔබේ විශාල සිහිනයේ පළමු තත්පර 12 අද ආරම්භ කරන්න. එක ඊමේල් එකක්, එක ඇමතුමක් හෝ එක සටහනක්.",
-    "src": "ඉතිහාසයෙන් - රයිට් සහෝදරයෝ",
-    "img": "images/art-1.jpg",
-    "date": "2026-12-01",
-    "en": {
-      "title": "A Twelve-Second Flight",
-      "hook": "Many things that changed the world began small and imperfect.",
-      "story": [
-        "On December 17, 1903, the Wright brothers flew a powered aircraft carrying a person at Kitty Hawk, America.",
-        "The first flight lasted just 12 seconds and covered about 37 metres. The final flight that day lasted about 59 seconds. Modern air travel grew from that small beginning."
-      ],
-      "todo": "Begin the first twelve seconds of your big dream today: one email, one call or one note.",
-      "src": "History — The Wright brothers"
-    }
   }
 ]
