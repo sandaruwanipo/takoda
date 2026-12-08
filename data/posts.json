@@ -216,30 +216,6 @@
     }
   },
   {
-    "n": 10,
-    "cat": "street",
-    "title": "පෝලිම දිගු කඩයට යන්නේ ඇයි?",
-    "hook": "ජනප්‍රිය බව සහ හොඳ තත්ත්වය එකම දෙයක් නොවේ.",
-    "story": [
-      "දවල් ආහාරයට තැනක් සොයන විට, පෝලිමක් ඇති කඩය අපි නොදැනීම තෝරා ගනිමු. රොබර්ට් චල්ඩිනි Influence පොතේ මෙයට සමාජ සාක්ෂිය (social proof) යැයි කියයි.",
-      "අන් අය කරන දේ නිවැරදි යැයි අපි සිතමු. මෙය ප්‍රයෝජනවත් කෙටි මඟක් වුවත්, සෑම විටම නිවැරදි නොවේ."
-    ],
-    "todo": "අද තීරණයක් ගැනීමේදී, අන් අය කරන නිසාද, මට සැබවින්ම ඕනෑ නිසාද කියා තමන්ගෙන් අසන්න.",
-    "src": "Influence - රොබර්ට් චල්ඩිනි",
-    "img": "images/art-3.jpg",
-    "date": "2026-12-09",
-    "en": {
-      "title": "Why Choose the Shop with the Long Queue?",
-      "hook": "Popularity and quality are not the same thing.",
-      "story": [
-        "When looking for lunch, we instinctively choose the shop with a queue. Robert Cialdini calls this social proof in his book Influence.",
-        "We assume that what others do is right. This can be a useful shortcut, but it is not always correct."
-      ],
-      "todo": "When making a decision today, ask whether you truly want it or are simply following others.",
-      "src": "Influence — Robert Cialdini"
-    }
-  },
-  {
     "n": 12,
     "cat": "street",
     "date": "2026-12-05",
