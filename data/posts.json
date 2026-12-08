@@ -240,30 +240,6 @@
     }
   },
   {
-    "n": 11,
-    "cat": "books",
-    "title": "පෙනෙන ධනයට වඩා නොපෙනෙන ධනය",
-    "hook": "ඉතිරි කළ දේ ඔබට අනාගතයේ නිදහස ලබා දෙයි.",
-    "story": [
-      "මෝගන් හවුසල් The Psychology of Money පොතේ පවසන්නේ, ලොකු ගෙයක් හෝ අලුත් වාහනයක් දැකීමෙන් කෙනෙකු ධනවතෙකැයි නිගමනය කිරීම වැරදි විය හැකි බවයි.",
-      "සැබෑ ධනය යනු වියදම් නොකර ඉතිරි කළ දෙයයි, එය කිසිවෙකුට නොපෙනේ. අන් අයට පෙන්වීමට වියදම් කරනවාට වඩා, ඔබට නිදහස දෙන ඉතිරියට සැලකිලිමත් වන්න."
-    ],
-    "todo": "ඔබට ඉතිරි කළ හැකි කුඩා මුදලක් තීරණය කර, මේ මාසයේදී එය මුලින්ම වෙන් කරන්න.",
-    "src": "The Psychology of Money - මෝගන් හවුසල්",
-    "img": "images/art-4.jpg",
-    "date": "2026-12-10",
-    "en": {
-      "title": "The Wealth You Cannot See",
-      "hook": "What you save gives you freedom in the future.",
-      "story": [
-        "In The Psychology of Money, Morgan Housel explains that seeing a large house or a new car can lead us to wrongly conclude that someone is wealthy.",
-        "Real wealth is what remains unspent, and it is invisible to others. Rather than spending to impress, pay attention to savings that give you freedom."
-      ],
-      "todo": "Choose a small amount you can save and set it aside first this month.",
-      "src": "The Psychology of Money — Morgan Housel"
-    }
-  },
-  {
     "n": 12,
     "cat": "street",
     "date": "2026-12-05",
