@@ -118,29 +118,5 @@
       "todo": "Write one sentence explaining why you are doing something difficult today.",
       "src": "Man’s Search for Meaning — Viktor Frankl"
     }
-  },
-  {
-    "n": 6,
-    "cat": "history",
-    "title": "වැසි දිය බිඳක්වත් මුහුදට නොයැවිය යුතුය",
-    "hook": "සම්පත් අපතේ නොයවා ඉදිරි දැක්මකින් කළමනාකරණය කරන්න.",
-    "story": [
-      "12 වන සියවසේ රජ කළ මහා පරාක්‍රමබාහු රජුට කියැවෙන වදනකි මෙය. වැස්සෙන් වැටෙන දිය බිඳක්වත් ප්‍රයෝජනයට නොගෙන මුහුදට ගලා යාමට ඉඩ නොදිය යුතුය.",
-      "වැව්, අමුණු සහ ඇළ මාර්ග ගොඩනැගීම පිටුපස තිබුණේ මේ දැක්මයි. පරාක්‍රම සමුද්‍රය අදත් අපට පෙන්වන්නේ දූරදර්ශී කළමනාකරණයේ වටිනාකමයි."
-    ],
-    "todo": "අද ඔබ අපතේ යවන වේලාව, මුදල් හෝ ශක්තිය එකක් හඳුනාගෙන, එය කුඩා ප්‍රමාණයකින් හෝ නවත්වන්න.",
-    "src": "ශ්‍රී ලංකා ඉතිහාසයෙන් - මහා පරාක්‍රමබාහු",
-    "img": "images/art-1.jpg",
-    "date": "2026-12-05",
-    "en": {
-      "title": "Let No Drop of Rain Go to Waste",
-      "hook": "Manage resources with foresight rather than wasting them.",
-      "story": [
-        "This saying is attributed to King Parakramabahu the Great, who ruled in the twelfth century: not a drop of rainwater should reach the sea without being put to use.",
-        "That vision lay behind the construction of reservoirs, dams and canals. The Parakrama Samudra still illustrates the value of farsighted management."
-      ],
-      "todo": "Identify one way you waste time, money or energy and reduce it, even by a little.",
-      "src": "Sri Lankan history — Parakramabahu the Great"
-    }
   }
 ]
