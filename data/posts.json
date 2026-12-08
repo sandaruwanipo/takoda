@@ -192,30 +192,6 @@
     }
   },
   {
-    "n": 9,
-    "cat": "books",
-    "title": "අවධානය අලුත් ධනයයි",
-    "hook": "නොබෙදුණු අවධානය අද ලෝකයේ දුර්ලභ කුසලතාවකි.",
-    "story": [
-      "කැල් නිව්පෝට් Deep Work පොතේ පවසන්නේ, ගැටළු සහිත වැඩක් නොබෙදුණු අවධානයෙන් කිරීමේ හැකියාව අද වඩාත් දුර්ලභ සහ වටිනා කුසලතාවක් බවයි.",
-      "දුරකථන දැනුම්දීම් නිතර බලන විට අපේ මනස එක කාර්යයකින් තවත් කාර්යයකට පනින අතර, ගැඹුරු සිතීමට අවශ්‍ය කාලය අහිමි වේ."
-    ],
-    "todo": "අද පැයක් දුරකථනය වෙනත් කාමරයක තබා, එක වැඩක් පමණක් කරන්න.",
-    "src": "Deep Work - කැල් නිව්පෝට්",
-    "img": "images/art-3.jpg",
-    "date": "2026-12-08",
-    "en": {
-      "title": "Attention Is the New Wealth",
-      "hook": "Undivided attention is a rare skill today.",
-      "story": [
-        "In Deep Work, Cal Newport describes the ability to tackle demanding work with undivided attention as an increasingly rare and valuable skill.",
-        "When we constantly check phone notifications, our minds jump between tasks and lose the time needed for deep thinking."
-      ],
-      "todo": "Put your phone in another room for an hour today and focus on one task.",
-      "src": "Deep Work — Cal Newport"
-    }
-  },
-  {
     "n": 12,
     "cat": "street",
     "date": "2026-12-05",
