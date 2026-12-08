@@ -168,30 +168,6 @@
     }
   },
   {
-    "n": 8,
-    "cat": "social",
-    "title": "මුලින් තේරුම් ගන්න, පසුව තේරුම් කරන්න",
-    "hook": "පිළිතුරු දීමට නොව, තේරුම් ගැනීමට අසන්න.",
-    "story": [
-      "ස්ටීවන් කවී The 7 Habits of Highly Effective People පොතේ එන පුරුද්දකි මෙය. බොහෝ විට අපි අන් අය කියන දේ අසන්නේ පිළිතුරු දීමට සූදානම් වෙමිනි, තේරුම් ගැනීමට නොවේ.",
-      "කෙනෙකු කතා කරන විට අතරමග නොකඩා, ඔහුගේ අදහස ඔබේම වචනවලින් නැවත පවසා බලන්න. එවිට වැරදි වැටහීම් අඩු වී විශ්වාසය වැඩි වේ."
-    ],
-    "todo": "අද එක් සංවාදයකදී, පිළිතුරු දීමට පෙර, අනෙකා කී දේ ඔබේ වචනවලින් එක් වරක් සාරාංශ කර පෙන්වන්න.",
-    "src": "The 7 Habits of Highly Effective People - ස්ටීවන් කවී",
-    "img": "images/art-2.jpg",
-    "date": "2026-12-07",
-    "en": {
-      "title": "Seek First to Understand",
-      "hook": "Listen to understand, not merely to reply.",
-      "story": [
-        "This habit appears in Stephen Covey’s The 7 Habits of Highly Effective People. Often we listen while preparing our reply rather than trying to understand.",
-        "Without interrupting, try restating the other person’s idea in your own words. This reduces misunderstandings and builds trust."
-      ],
-      "todo": "In one conversation today, summarize what the other person said before replying.",
-      "src": "The 7 Habits of Highly Effective People — Stephen Covey"
-    }
-  },
-  {
     "n": 12,
     "cat": "street",
     "date": "2026-12-05",
