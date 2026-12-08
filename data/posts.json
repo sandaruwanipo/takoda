@@ -94,29 +94,5 @@
       "todo": "If you are dwelling on something you missed today, write down just one next step and take it.",
       "src": "A lesson from street life"
     }
-  },
-  {
-    "n": 5,
-    "cat": "books",
-    "title": "ජීවිතයට හේතුවක් ඇත්නම්",
-    "hook": "අරමුණක් ඇති මිනිසාට දුෂ්කරතා දරාගැනීම පහසු වේ.",
-    "story": [
-      "වික්ටර් ෆ්‍රැන්කල් මනෝවිද්‍යාඥයෙකි. ඔහු නාසි බන්ධනාගාර කඳවුරුවල වසර ගණනක් ගත කළ අතර, එම අත්දැකීම් ඇසුරින් Man's Search for Meaning ලිවීය.",
-      "සියල්ල අහිමි වුවද, තමා එම තත්ත්වයට ප්‍රතිචාර දක්වන ආකාරය තෝරා ගැනීමේ නිදහස මිනිසාට ඉතිරි වන බව ඔහු පැවසීය. අරමුණක් ඇත්තන්ට දුෂ්කරතා දරා ගැනීම පහසු බවද ඔහු නිරීක්ෂණය කළේය."
-    ],
-    "todo": "අද ඔබ දුෂ්කර දෙයක් කරන්නේ කුමක් වෙනුවෙන්දැයි වාක්‍යයකින් ලියා තබන්න.",
-    "src": "Man's Search for Meaning - වික්ටර් ෆ්‍රැන්කල්",
-    "img": "images/art-3.jpg",
-    "date": "2026-12-04",
-    "en": {
-      "title": "A Reason to Live",
-      "hook": "Having a purpose makes hardship easier to endure.",
-      "story": [
-        "Viktor Frankl was a psychologist who spent years in Nazi prison camps and wrote Man’s Search for Meaning from those experiences.",
-        "He argued that even when everything is lost, people retain the freedom to choose how they respond. He also observed that a sense of purpose helps people endure hardship."
-      ],
-      "todo": "Write one sentence explaining why you are doing something difficult today.",
-      "src": "Man’s Search for Meaning — Viktor Frankl"
-    }
   }
 ]
