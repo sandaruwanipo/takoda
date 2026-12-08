@@ -1,26 +1,45 @@
 [
   {
     "n": 1,
-    "cat": "books",
-    "title": "දිනපතා 1%ක් වැඩිදියුණු වන්න",
-    "hook": "සුළු වෙනස්කම්, කාලයත් සමඟ විශාල ප්‍රතිඵල බවට පත්වේ.",
+    "en": {
+      "title": "Myself",
+      "hook": "Around Takoda’s Campfire",
+      "story": [
+        "Back in those days, many a tale was told around the campfire. One story would weave itself into another, and there was a peculiar sweetness to the way they unfolded beneath the night sky.",
+        "Things aren't quite the way they were when we were children. Even Jaco has heard me say it time and again — as the years have passed, the very flavour of storytelling has changed.",
+        "Nowadays, hardly anyone seems to have the time to read those old stories, let alone sit down and tell them.",
+        "But what I'm about to share with you isn't another ancient Native American legend gathered from the pages of history. Who am I to retell those tales?",
+        "What I wish to do is put into words the stories I've discovered between the pages of books and the experiences life has placed along my path.",
+        "I may not have climbed as high up the ladder of education as Jaco did, but out here in Arizona, beyond one stretch of scrubland and into the next, I've read more books than you might imagine.",
+        "There is a strange delight in telling the young ones about things that happened over these seventy-four years of my life, speaking of them as though they happened only yesterday.",
+        "Whatever others may say, for an old fellow like me, Takoda, and my cousin Jaco, it brings a peculiar kind of joy — much like sitting open-mouthed in wonder, watching an Uktena slither around the campfire.",
+        "So, starting tomorrow, come and find yourself a little space beside my fire.",
+        "Sit awhile.",
+        "And listen to my curious tales.",
+        "Some you may find easy to swallow. Others may leave you wondering what on earth I was talking about. And that's perfectly all right.",
+        "Even Jaco, who has seen more than sixty summers himself, often tells me the same thing:",
+        "“Oh, for heaven's sake, Takoda, shut your mouth for a while! One page of a book is enough to keep that tongue of yours wagging for an entire week.”"
+      ],
+      "todo": "Just new begining",
+      "src": "No Sources"
+    },
+    "cat": "history",
+    "date": "2026-12-09",
+    "title": "ටකාඩෝ ගේ ගිනි මැල වටේ",
+    "hook": "මං මොකක්ද මේ",
     "story": [
-      "ජේම්ස් ක්ලියර්ගේ Atomic Habits පොතේ ප්‍රධාන අදහස මෙයයි. සෑම දිනකම අපි 1%ක් වැඩිදියුණු වුවහොත්, වසරක් අවසානයේ අපි මුල් තත්ත්වයට වඩා ආසන්න වශයෙන් 37 ගුණයක් දියුණු වී සිටිමු.",
-      "අපි බොහෝ විට බලාපොරොත්තු වන්නේ එක පිම්මෙන් ලැබෙන විශාල වෙනසකි. නමුත් සැබෑ වෙනස ඇති වන්නේ කිසිවෙකු නොදකින සුළු පියවරවල් නිසාය."
+      "ගොඩක් කතා කියවුනේ ඒ දවස් වල ගිනි මැල වටේ ඉඳ ගෙන.. එකට එකක් ගොතන ගෙතෙන කතා වල තියෙන්නේ ම අමුතුම රහක්.. ",
+      "පොඩි කාලේ වගේ නැති උනාට ජාකො ට උනත් මං කියන්නේ දැන් කතා කාලෙත් එක්ක කතා වල රහ වෙනස් උනා කියන එක. ",
+      "කාටත් දැන් ඒ පරණ කතා කියවන්න කරන්න කාලයක් නැතිතරම්. ",
+      "ඒ කොහොම උනත් මං මේ කියන්නේ හයිවනා වල ගොඩ ගැහුන තවත් පාරම්පරික රතු ඉන්දියානු කතාවක් නෙවේ.. ඒවා කාට කියන්නෑකිද..",
+      "මට ඕන මං පොත පතේ කියවපු කතන්දර මූන දුන්න ජීවිත අත්දැකීම් වචන කරන්න. ජාකො තරම් උසස් පන්තියට මං අකුරු කරල නැති උනත්, මේ ඇරිසෝනා වේ පඳුරෙන් පඳුරකට එහා.. මං පොත පත කියවල ඇති නොසෑහෙන්න...",
+      "මේ අවුරුදු හැත්තෑ හතර දොහකට උන දේවල් පොඩි උං එක්ක දැන් දැක්ක වගේ දෙසා බාන එක, කවුරු කොහොම කිව්වත් ටකාඩෝ වෙච්ච මටත් මගේ මහප්පා ගේ පුතා ජාකො ටත්, ගිනි මැල් වටේ දුවන උක්ටෙනාවෙක් දිහා කට ඇරං බලියං ඉන්නවා වගේ අමුතු ආස්වාදයක්..",
+      "එහෙනං හෙට ඉදන් ඔහැයි මයේ ගිනි මැල් වටේ ඉඩ තියන තැනක වාඩි වෙන්න..මගේ අමුතු කතා අහන්න..",
+      "සමහරක දිරවයි.. හමහරක් තේරුම් ගන්න ත් බැරිවෙයි .. ඒකට කමක් නෑ.. අවුරුදු හැටකට එහා ඉන්න ජාකො කියන්න ත් ඒක..",
+      "\" ටකාඩෝ කට වහං හිටුකෝ.. එක පොතක පිටුවක් ඇති උඹට සතියක කියවිල්ල කට..\""
     ],
     "todo": "දැනටමත් ඔබ කරන දෙයකට අද විනාඩි 5ක් අමතරව එක් කරන්න. පොතක පිටුවක් කියවීම, සවස ඇවිදීමක් හෝ අලුත් වචනයක් ඉගෙන ගැනීම.",
-    "src": "Atomic Habits - ජේම්ස් ක්ලියර්",
-    "img": "images/art-4.jpg",
-    "date": "2026-11-30",
-    "en": {
-      "title": "Improve by 1% Every Day",
-      "hook": "Small changes turn into big results over time.",
-      "story": [
-        "This is a central idea in James Clear’s Atomic Habits. If we improve by 1% every day, by the end of a year we will be roughly 37 times better than where we started.",
-        "We often hope for a dramatic change in one leap. Yet real change comes from small steps that nobody notices."
-      ],
-      "todo": "Add five minutes to something you already do today: read a page, take an evening walk or learn a new word.",
-      "src": "Atomic Habits — James Clear"
-    }
+    "src": "සෝස් නෑ",
+    "img": "images/story-1-644d94445b.webp"
   }
 ]
