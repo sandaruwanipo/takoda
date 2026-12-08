@@ -144,30 +144,6 @@
     }
   },
   {
-    "n": 7,
-    "cat": "books",
-    "title": "උදේම අභියෝගයට සූදානම් වන්න",
-    "hook": "අභියෝග අපේක්ෂිත වූ විට, කෝපය අඩු වේ.",
-    "story": [
-      "රෝම අධිරාජ්‍යයා වූ මාකස් ඔරීලියස් තමාට ම ලියූ සටහන් (Meditations) වල, උදේ අවදි වී ඔහුට බාධා කරන, කෘතඥතාව නැති, අධිමානී මිනිසුන් හමුවනු ඇතැයි තමාටම මතක් කර ගත්තේය.",
-      "ඒ දුක් වීමට නොව, සූදානම්ව සිටීමටය. දවසේ අපහසුතා අප්‍රත්‍යාශිත නොවන විට, අපේ ප්‍රතිචාරය ශාන්ත වේ."
-    ],
-    "todo": "අද උදෑසන, දවසේ ඇතිවිය හැකි එක අභියෝගයක් ගැන සිතා, එයට ඔබේ ප්‍රතිචාරය කල්තබා තීරණය කරන්න.",
-    "src": "Meditations - මාකස් ඔරීලියස්",
-    "img": "images/art-4.jpg",
-    "date": "2026-12-06",
-    "en": {
-      "title": "Prepare for Challenges in the Morning",
-      "hook": "When challenges are expected, anger diminishes.",
-      "story": [
-        "In his private notes, Meditations, Roman emperor Marcus Aurelius reminded himself each morning that he would meet obstructive, ungrateful and arrogant people.",
-        "This was not to make himself miserable but to prepare. When difficulties are not unexpected, we can respond more calmly."
-      ],
-      "todo": "Think of one challenge you may face today and decide in advance how you will respond.",
-      "src": "Meditations — Marcus Aurelius"
-    }
-  },
-  {
     "n": 12,
     "cat": "street",
     "date": "2026-12-05",
