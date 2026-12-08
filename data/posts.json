@@ -70,29 +70,5 @@
       "todo": "Remember the name of the first new person you meet today and recall it this evening.",
       "src": "How to Win Friends and Influence People — Dale Carnegie"
     }
-  },
-  {
-    "n": 4,
-    "cat": "street",
-    "title": "මග හැරුණු බස් එක",
-    "hook": "ගිය දේ ගැන නොව, එන දේ ගැන ශක්තිය යොදවන්න.",
-    "story": [
-      "උදේ බස් එක ඇස් ඉදිරිපිටම පිටත් වී ගියහොත්, බොහෝ දෙනා කෝපයෙන් හෝ කලකිරීමෙන් වේලාව නාස්ති කරති.",
-      "පාරේ පළපුරුදු ගමන්කරුවන් කරන්නේ කෙටි සුසුමක් හෙළා, ඊළඟ බස් එක කොතැනින් ගත හැකිදැයි බැලීමයි. අවස්ථාවක් මග හැරුණ විට, ශක්තිය යොමු විය යුත්තේ ඊළඟ අවස්ථාවටය."
-    ],
-    "todo": "අද මග හැරුණු දෙයක් ගැන සිතමින් සිටිනවා නම්, ඊළඟ පියවර එක පමණක් ලියා ඒක ක්‍රියාත්මක කරන්න.",
-    "src": "වීදි ජීවිතයෙන් ගත් පාඩමක්",
-    "img": "images/art-2.jpg",
-    "date": "2026-12-03",
-    "en": {
-      "title": "The Bus You Missed",
-      "hook": "Spend your energy on what comes next, not what has gone.",
-      "story": [
-        "When the morning bus leaves right before our eyes, many of us waste time feeling angry or disappointed.",
-        "Experienced commuters take a short breath and look for the next bus. When an opportunity passes, direct your energy towards the next one."
-      ],
-      "todo": "If you are dwelling on something you missed today, write down just one next step and take it.",
-      "src": "A lesson from street life"
-    }
   }
 ]
