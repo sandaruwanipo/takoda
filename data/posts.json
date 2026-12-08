@@ -46,29 +46,5 @@
       "todo": "Begin the first twelve seconds of your big dream today: one email, one call or one note.",
       "src": "History — The Wright brothers"
     }
-  },
-  {
-    "n": 3,
-    "cat": "social",
-    "title": "නමක් මතක තබා ගැනීමේ බලය",
-    "hook": "කෙනෙකුට තමන්ගේ නම ඇසීම තරම් ප්‍රිය කරන වචනයක් නැත.",
-    "story": [
-      "ඩේල් කානගී How to Win Friends and Influence People පොතේ පවසන්නේ, ඕනෑම භාෂාවකින් මිනිසෙකුට වඩාත්ම මිහිරි ශබ්දය ඔහුගේම නම බවයි.",
-      "අලුත් කෙනෙකු හමුවූ විට නම හොඳින් අසා, සංවාදයේදී එක් වරක් දෙවරක් එය භාවිතා කරන්න. එවිට ඔහු හෝ ඇය ඔබට වැදගත් කෙනෙකු බව දැනේ."
-    ],
-    "todo": "අද හමුවන පළමු අලුත් පුද්ගලයාගේ නම මතක තබා ගෙන, සවස වන තුරු එය නැවත කියා බලන්න.",
-    "src": "How to Win Friends and Influence People - ඩේල් කානගී",
-    "img": "images/art-2.jpg",
-    "date": "2026-12-02",
-    "en": {
-      "title": "The Power of Remembering a Name",
-      "hook": "Few words are as welcome to someone as their own name.",
-      "story": [
-        "In How to Win Friends and Influence People, Dale Carnegie describes a person’s own name as an especially sweet sound in any language.",
-        "When you meet someone new, listen carefully to their name and use it once or twice in conversation. It helps them feel that they matter to you."
-      ],
-      "todo": "Remember the name of the first new person you meet today and recall it this evening.",
-      "src": "How to Win Friends and Influence People — Dale Carnegie"
-    }
   }
 ]
